@@ -70,7 +70,7 @@ vim.api.nvim_create_autocmd('FileType', {
 vim.api.nvim_create_autocmd('FileType', {
   pattern = 'csv',
   callback = function()
-    vim.api.nvim_buf_set_keymap(0, 'n', '<C-d>', "G:pu=strftime('%a %d %b %Y')<CR>A;0940;1740;toimistolla", { noremap = true, silent = true })
+    vim.api.nvim_buf_set_keymap(0, 'n', '<C-d>', "G:pu=strftime('%a %d %b %Y')<CR>A;0830;1630;toimistolla", { noremap = true, silent = true })
   end,
 })
 
