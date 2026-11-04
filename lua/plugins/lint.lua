@@ -10,6 +10,12 @@ return {
         json = { 'jsonlint' },
       }
 
+      lint.linters['markdownlint-cli2'].args = {
+        '--config',
+        vim.fn.expand '~/.config/markdownlint-cli2/markdownlint-cli2.jsonc',
+        '-',
+      }
+
       -- To allow other plugins to add linters to require('lint').linters_by_ft,
       -- instead set linters_by_ft like this:
       -- lint.linters_by_ft = lint.linters_by_ft or {}
