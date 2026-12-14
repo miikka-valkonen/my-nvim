@@ -94,3 +94,14 @@ vim.o.softtabstop = 2
 
 -- disable cmdline
 vim.o.cmdheight = 0
+
+vim.opt.diffopt = {
+  'internal',
+  'filler',
+  'closeoff',
+  'context:12',
+  'algorithm:histogram',
+  'linematch:200',
+  'indent-heuristic',
+  'iwhite',
+}

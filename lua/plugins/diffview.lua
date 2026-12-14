@@ -64,7 +64,7 @@ return {
     { '<leader>gd', ':DiffviewOpen<CR>', desc = '[D]iffview', silent = true },
   },
   opts = {
-    enhanced_diff_hl = true,
+    enhanced_diff_hl = false,
     keymaps = {
       file_panel = {
         {
