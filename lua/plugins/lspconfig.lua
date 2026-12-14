@@ -266,6 +266,7 @@ return {
 
       vim.lsp.config('ionide', {
         cmd = { 'fsautocomplete' },
+        init_options = { UnnecessaryParenthesesAnalyzer = false },
         on_attach = function(client, _)
           client.server_capabilities.semanticTokensProvider = nil
         end,
