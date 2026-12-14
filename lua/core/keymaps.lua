@@ -54,9 +54,9 @@ end, { desc = '[W]orkhours' })
 
 vim.keymap.set('n', '<leader>O', function()
   if vim.env.TMUX then
-    vim.system { 'tmux', 'split-window', '-h', 'opencode --port' }
+    vim.system { 'tmux', 'split-window', '-h', 'opencode' }
   else
-    vim.cmd 'vsplit term://opencode --port | wincmd p'
+    vim.cmd 'vsplit term://opencode | wincmd p'
   end
 end, { desc = '[O]pencode', silent = true })
 
