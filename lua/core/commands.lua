@@ -70,7 +70,11 @@ vim.api.nvim_create_autocmd('FileType', {
 vim.api.nvim_create_autocmd('FileType', {
   pattern = 'csv',
   callback = function()
-    vim.api.nvim_buf_set_keymap(0, 'n', '<C-d>', "G:pu=strftime('%a %d %b %Y')<CR>A;0830;1630;toimistolla", { noremap = true, silent = true })
+    vim.keymap.set('n', '<C-d>', "G:pu=strftime('%a %d %b %Y')<CR>A;0830;1630;toimistolla", {
+      buffer = true,
+      desc = 'Append workday row',
+      silent = true,
+    })
   end,
 })
 

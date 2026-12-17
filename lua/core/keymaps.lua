@@ -97,10 +97,10 @@ vim.keymap.set('n', '<leader>rf', function()
   -- Get subdirectories under src/ that contain local.settings.json
   for name in vim.fs.dir(src_path) do
     local dir_path = src_path .. name
-    local stat = vim.loop.fs_stat(dir_path)
+    local stat = vim.uv.fs_stat(dir_path)
     if stat and stat.type == 'directory' then
       local settings_path = dir_path .. '/local.settings.json'
-      local settings_stat = vim.loop.fs_stat(settings_path)
+      local settings_stat = vim.uv.fs_stat(settings_path)
       if settings_stat and settings_stat.type == 'file' then
         table.insert(dirs, name)
       end
